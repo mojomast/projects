@@ -1,0 +1,145 @@
+{
+  "_doc": "First matching rule wins. 'match' is a regex tested (case-insensitive) against 'name', 'topics' and 'description' as listed in 'fields'. 'overrides' pins a repo to a category by exact name. Edit and re-run scripts/build_catalog.py.",
+  "overrides": {
+    "rizzstack": "Rizzstack & agent factory",
+    "rizzforge": "Rizzstack & agent factory",
+    "rizzline": "Rizzstack & agent factory",
+    "bundlebees": "Hermes plugins & agents",
+    "workflow": "Rizzstack & agent factory",
+    "comfyrizz": "ComfyUI, video & media",
+    "hyperrizz": "ComfyUI, video & media",
+    "fpsrizz": "Games",
+    "uirizz": "Hermes plugins & agents",
+    "assetrizz": "Games",
+    "assetrizz-site": "Games",
+    "monorepussy": "Ussyverse sites & community",
+    "ussyverse": "Ussyverse sites & community",
+    "routetok": "LLM routers & AI infrastructure",
+    "ussyrouter": "LLM routers & AI infrastructure",
+    "llmproxy": "LLM routers & AI infrastructure",
+    "jackpotsyndicate": "Games",
+    "templeossy": "Experiments & other",
+    "iMaCoMpUtERussy": "Experiments & other",
+    "rpg-dm-bot": "Bots & chat",
+    "Beatrice": "Bots & chat",
+    "TurboSlop": "Ussyverse sites & community",
+    "flight-paths": "Ussyverse sites & community",
+    "rgbagentflightindicator": "Developer tools & CLI",
+    "orbitdesktop": "Hermes plugins & agents",
+    "orbit-control-plane": "Security, ops & infrastructure",
+    "diffusionchatussy": "Bots & chat",
+    "repoworkshop": "Rizzstack & agent factory",
+    "gemini-nano-banana-discord-bot": "Bots & chat",
+    "breathwatch": "Apps & business software",
+    "familydashboardussy": "Apps & business software",
+    "ytkiosk": "Apps & business software",
+    "warpussy": "Developer tools & CLI",
+    "slop-factory": "Rizzstack & agent factory",
+    "vesuvius-autoresearch": "Experiments & other",
+    "openclawremoteussy": "Developer tools & CLI",
+    "ussycodeproxy": "Ussyverse sites & community",
+    "ussyring": "Ussyverse sites & community",
+    "topussy": "Security, ops & infrastructure",
+    "arrhivescrape": "Developer tools & CLI",
+    "qwensite": "Ussyverse sites & community",
+    "ussyverse-monitor": "Security, ops & infrastructure",
+    "evenia-mudlet-llm": "Games",
+    "assetrizz-hermes": "Hermes plugins & agents"
+  },
+  "rules": [
+    {
+      "category": "Hermes plugins & agents",
+      "fields": [
+        "name",
+        "topics"
+      ],
+      "match": "hermes|hermagotchi|bundlebees|poptart|^eoh$"
+    },
+    {
+      "category": "Rizzstack & agent factory",
+      "fields": [
+        "name",
+        "description"
+      ],
+      "match": "rizz(stack|forge|line)|devussy|nexussy|nexdev|geoffrussy|ralphussy|swarm|repoworkshop|clanker|agent orchestrat|devplan|coding agent|coding harness|delivery pipeline|agent harness|verigate|hyvv|kintsugi|unconformity|churnmap|citewiser|kportussy|becomussy|cabinet-of-almosts"
+    },
+    {
+      "category": "ComfyUI, video & media",
+      "fields": [
+        "name",
+        "description",
+        "topics"
+      ],
+      "match": "comfy|higgsfield|video|film|motion-graphics|hyperframes|trance|sitcom|podcast|mediagecko|image asset|bananagen|nano-banana|embroider|stitch|clipper|diffusion"
+    },
+    {
+      "category": "Music & audio",
+      "fields": [
+        "name",
+        "description"
+      ],
+      "match": "music|synth|daw|vst|audio|guitar|strudel|jam|vocal|fruityboofs|flexi"
+    },
+    {
+      "category": "Games",
+      "fields": [
+        "name",
+        "description",
+        "topics"
+      ],
+      "match": "game|rpg|roguelite|arena|brawler|metroidvania|pachinko|peggle|clicker|mud|tcg|roguelit|stallion|pokemon|feverfall|ludotape|voltron|recomp|pixelknight|cocs|velvetrp|clawpocalypse|slophero|containerwarz|terrarium|buttfights|pawn-shop|scoreboard|iMaCoMpUtER|templeos|tinkeros"
+    },
+    {
+      "category": "LLM routers & AI infrastructure",
+      "fields": [
+        "name",
+        "description",
+        "topics"
+      ],
+      "match": "router|proxy|gateway|llm|rag|openrouter|inference|token"
+    },
+    {
+      "category": "Bots & chat",
+      "fields": [
+        "name",
+        "description"
+      ],
+      "match": "discord|irc|bot\\b|chat|mudlet|beatrice|xcancel"
+    },
+    {
+      "category": "Ussyverse sites & community",
+      "fields": [
+        "name",
+        "description"
+      ],
+      "match": "ussysite|ussyverse|ussyring|ussy\\.|webring|ussycode|site|portfolio|showcase|website|annual|monograph|editorial"
+    },
+    {
+      "category": "Security, ops & infrastructure",
+      "fields": [
+        "name",
+        "description",
+        "topics"
+      ],
+      "match": "security|compromise|incident|firecracker|vm\\b|dashboard|monitor|observab|backup|pfsense|ops|kiosk|deploy|rackspace|topussy|btop|terminal|pty|fireslice|365"
+    },
+    {
+      "category": "Developer tools & CLI",
+      "fields": [
+        "name",
+        "description",
+        "topics"
+      ],
+      "match": "cli\\b|tool|toolkit|generator|developer|framework|scrape|bake|build|editor|warp|opencode|kilo|roo"
+    },
+    {
+      "category": "Apps & business software",
+      "fields": [
+        "name",
+        "description"
+      ],
+      "match": "ticket|dashboard|family|app\\b|management|template|website|breath"
+    }
+  ],
+  "fallback": "Experiments & other"
+}

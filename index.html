@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-print-mode="darkroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Source Directory · every public project by mojomast</title>
+  <meta name="description" content="A searchable, filterable catalog of every public repository by mojomast (Kyle Durepos). Laid out after SLOP ILLUSTRATED (ussysite6)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,900;1,9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./catalog.css" />
+  <script>try{var m=localStorage.getItem('catalog-mode');if(m)document.documentElement.dataset.printMode=m}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#directory">Skip to the directory</a>
+
+  <header class="running-header" aria-label="Running header">
+    <div class="running-inner">
+      <a class="si-monogram" href="#cover" aria-label="Source Directory home">Pr<span>.</span></a>
+      <strong class="running-label">FOLIO 01 / THE SOURCE DIRECTORY</strong>
+      <nav class="running-nav" aria-label="Sections">
+        <a href="#cover">Cover</a><a href="#directory">Directory</a><a href="#colophon">Colophon</a>
+      </nav>
+      <div class="stock-switcher" role="group" aria-label="Paper stock">
+        <button class="stock-btn" data-mode="cream-press" aria-pressed="false">Cream</button>
+        <button class="stock-btn" data-mode="blueprint" aria-pressed="false">Blueprint</button>
+        <button class="stock-btn" data-mode="darkroom" aria-pressed="true">Darkroom</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="issue">
+    <section id="cover" class="spread spread--cover">
+      <i class="crop crop-tl"></i><i class="crop crop-tr"></i><i class="crop crop-bl"></i><i class="crop crop-br"></i>
+      <div class="cover-top"><span>A catalog of everything shipped, shelved and half-finished</span><span id="cover-date">—</span></div>
+      <h1 class="masthead" aria-label="The Source Directory">
+        <span class="mast-word">SOURCE</span>
+        <span class="mast-sub">Directory<span class="mast-dot">.</span></span>
+      </h1>
+      <div class="cover-banner"><span>Every public repository by <a href="https://github.com/mojomast">@mojomast</a></span><span>Edited by SLOPTIMUS PRIME</span></div>
+      <dl class="cover-stats" id="cover-stats" aria-label="Catalog totals"></dl>
+      <div class="cover-bottom"><strong>Search it. Filter it. Save a reading list.</strong><a href="#directory">Open the directory <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section id="directory" class="spread spread--directory" aria-labelledby="dir-title">
+      <div class="folio-header"><span>THE SOURCE DIRECTORY</span><span>ALL PUBLIC PROJECTS</span><span>FOLIO 02</span></div>
+      <header class="dir-heading">
+        <h2 id="dir-title">Every way in.</h2>
+        <p class="dir-intro">Open a repository. Save your next read. Take the list with you.</p>
+      </header>
+
+      <div class="controls" role="search">
+        <label class="search-box"><span class="sr-only">Search projects</span>
+          <input id="q" type="search" placeholder="Search names, descriptions, topics…   ( / )" autocomplete="off" />
+        </label>
+        <label class="sel"><span>Language</span><select id="f-lang"></select></label>
+        <label class="sel"><span>Topic</span><select id="f-topic"></select></label>
+        <label class="sel"><span>Sort</span>
+          <select id="f-sort">
+            <option value="pushed">Recently updated</option>
+            <option value="created">Newest created</option>
+            <option value="stars">Most stars</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
+        <div class="view-switch" role="group" aria-label="View">
+          <button type="button" data-view="cards" aria-pressed="true">Cards</button>
+          <button type="button" data-view="list" aria-pressed="false">Directory</button>
+        </div>
+      </div>
+
+      <div id="cats" class="cats" role="group" aria-label="Categories"></div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <div class="workbench">
+        <div class="shelf">
+          <div id="results" class="results view-cards"></div>
+          <details id="forks-wrap" class="forks-wrap">
+            <summary><span>Forks &amp; upstream mirrors</span><span id="forks-count"></span></summary>
+            <p class="forks-note">Repositories forked from someone else’s work. Mostly kept for my own patches and experiments.</p>
+            <div id="forks" class="results view-cards"></div>
+          </details>
+        </div>
+
+        <aside class="desk" aria-label="Your reading list">
+          <div class="desk-heading"><span>Your next reads</span><strong id="saved-count">00</strong></div>
+          <div id="queue" class="queue"><p class="queue-empty">Nothing saved yet. Use “Save” on any entry.</p></div>
+          <div class="desk-tools">
+            <button id="copy-list" type="button" disabled>Copy as Markdown ↗</button>
+            <button id="clear-list" type="button" disabled>Clear list</button>
+          </div>
+          <p id="desk-status" class="desk-status" role="status" aria-live="polite"></p>
+          <p class="desk-note">Saved in this browser only.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="colophon" class="spread spread--colophon">
+      <div class="colophon">
+        <span class="si-monogram big" aria-hidden="true">Pr<span>.</span></span>
+        <div>
+          <h3>Slop, catalogued.</h3>
+          <p>Layout and typography follow <a href="https://github.com/mojomast/ussysite6">SLOP ILLUSTRATED (ussysite6)</a>: three paper stocks, six typefaces, folio headers and a Source Room directory. Metadata comes from the public GitHub API; nothing is cloned. Last refreshed <time id="generated">—</time>. <a href="https://github.com/mojomast/projects">Source and refresh instructions</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="./catalog.js"></script>
+</body>
+</html>
